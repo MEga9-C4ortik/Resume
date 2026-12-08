@@ -46,12 +46,6 @@ const education = [
         period: "Aug 2025 – Aug 2026",
         note: "CGPA 3.58",
     },
-    {
-        school: "Secondary Specialized School №7, Ashgabat, Turkmenistan",
-        program: "Secondary Education",
-        period: "Sep 2013 – May 2025",
-        note: "Academic result: 28A",
-    },
 ];
 
 // ---------- Helpers ----------
