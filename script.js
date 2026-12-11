@@ -1,4 +1,3 @@
-// ---------- DATA: edit these arrays, not the HTML ----------
 
 const projects = [
     {
@@ -6,8 +5,7 @@ const projects = [
         description:
             "Full-stack daily dashboard that pulls in Google Calendar, the Notion API, GitHub activity and weather, with a habit tracker that keeps its history. I’ve used it every day since June.",
         tags: ["Next.js", "Neon PostgreSQL", "Prisma"],
-        // It reads your private data, so a live demo isn't safe: use screenshots or a demo mode.
-        links: [{ label: "Source code", href: "https://github.com/MEga9-C4ortik/MegaDashboard" }], // TODO: real repo URL
+        links: [{ label: "Source code", href: "https://github.com/MEga9-C4ortik/MegaDashboard" }],
     },
     {
         title: "F1 Dashboard",
@@ -15,8 +13,8 @@ const projects = [
             "Race replay with timeline scrubbing. Track maps are drawn as SVG from driver coordinates, with session-level caching over the OpenF1 and Jolpica APIs.",
         tags: ["SVG", "OpenF1 API", "Jolpica API"],
         links: [
-            { label: "Live site", href: "https://mega-f1-dashboard.vercel.app/" }, // TODO
-            { label: "Source code", href: "https://github.com/MEga9-C4ortik/MegaF1Dashboard" }, // TODO
+            { label: "Live site", href: "https://mega-f1-dashboard.vercel.app/" },
+            { label: "Source code", href: "https://github.com/MEga9-C4ortik/MegaF1Dashboard" },
         ],
     },
     {
@@ -25,8 +23,17 @@ const projects = [
             "A library of 100+ judo techniques for SUJ (Sunway University Judo).",
         tags: ["React", "Vite", "Vercel"],
         links: [
-            { label: "Live site", href: "https://judo-delta.vercel.app/" }, // TODO
-            { label: "Source code", href: "https://github.com/MEga9-C4ortik/Judo" }, // TODO
+            { label: "Live site", href: "https://judo-delta.vercel.app/" },
+            { label: "Source code", href: "https://github.com/MEga9-C4ortik/Judo" },
+        ],
+    },
+    {
+        title: "Cosmo Game",
+        description: "2D pixel top down action shooter game created with Godot Engine",
+        tags: ["Game", "Godot", "Web app"],
+        links: [
+            {Label: "Link", href: "https://mega987.itch.io/"},
+            {Label: "Source code", href: "https://github.com/MEga9-C4ortik/Cosmo"},
         ],
     },
 ];
