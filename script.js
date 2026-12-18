@@ -32,8 +32,8 @@ const projects = [
         description: "2D pixel top down action shooter game created with Godot Engine",
         tags: ["Game", "Godot", "Web app"],
         links: [
-            {Label: "Link", href: "https://mega987.itch.io/"},
-            {Label: "Source code", href: "https://github.com/MEga9-C4ortik/Cosmo"},
+            {label: "Link", href: "https://mega987.itch.io/cosmo"},
+            {label: "Source code", href: "https://github.com/MEga9-C4ortik/Cosmo"},
         ],
     },
 ];
